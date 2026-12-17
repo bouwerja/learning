@@ -48,25 +48,25 @@ The bot trades one instrument, Bybit's BTCUSDT USDT-margined perpetual contract,
 
 ## 2. Definitions and abbreviations
 
-|   |   |
-|---|---|
-|Term|Meaning|
-|Candle|A 4-hour price bar in UTC, starting at 00:00, 04:00, 08:00, 12:00, 16:00 or 20:00|
-|Closed candle|A candle whose 4-hour period has ended; the bot never acts on a candle still forming|
-|EMA(200)|Exponential moving average of the last 200 closing prices, weighted towards recent candles|
-|ATR(14)|Average true range over 14 candles using Wilder's smoothing; a measure of volatility in USDT|
-|20-candle high (HH20)|The highest high of the 20 candles before the current candle, excluding the current candle|
-|Lot|One entry created by one signal, with its own quantity, entry price, stop loss and take profit|
-|Position|Bybit's single aggregate BTCUSDT long, into which all open lots are merged|
-|Wallet balance|Account balance after closed trades, fees and funding, excluding unrealised profit or loss|
-|Equity|Wallet balance plus unrealised profit or loss on open lots|
-|Maker / taker|A maker order rests on the order book before it fills; a taker order fills immediately against it|
-|Funding|A payment between long and short holders every 8 hours that keeps the perpetual price close to the spot price|
-|Isolated margin|Margin assigned to one position only; a liquidation loses that margin and nothing else|
-|MMR|Maintenance margin rate: the minimum margin, as a share of position value, needed to keep a position open|
-|Liquidation price (LP)|The mark price at which Bybit forcibly closes the position|
-|R|The amount a lot risks at its stop: 1% of wallet balance at entry|
-|Monthly loss cap|The rule that blocks new lots once the wallet is 4% below its value at the start of the calendar month|
+|                        |                                                                                                               |
+| ---------------------- | ------------------------------------------------------------------------------------------------------------- |
+| Term                   | Meaning                                                                                                       |
+| Candle                 | A 4-hour price bar in UTC, starting at 00:00, 04:00, 08:00, 12:00, 16:00 or 20:00                             |
+| Closed candle          | A candle whose 4-hour period has ended; the bot never acts on a candle still forming                          |
+| EMA(200)               | Exponential moving average of the last 200 closing prices, weighted towards recent candles                    |
+| ATR(14)                | Average true range over 14 candles using Wilder's smoothing; a measure of volatility in USDT                  |
+| 20-candle high (HH20)  | The highest high of the 20 candles before the current candle, excluding the current candle                    |
+| Lot                    | One entry created by one signal, with its own quantity, entry price, stop loss and take profit                |
+| Position               | Bybit's single aggregate BTCUSDT long, into which all open lots are merged                                    |
+| Wallet balance         | Account balance after closed trades, fees and funding, excluding unrealised profit or loss                    |
+| Equity                 | Wallet balance plus unrealised profit or loss on open lots                                                    |
+| Maker / taker          | A maker order rests on the order book before it fills; a taker order fills immediately against it             |
+| Funding                | A payment between long and short holders every 8 hours that keeps the perpetual price close to the spot price |
+| Isolated margin        | Margin assigned to one position only; a liquidation loses that margin and nothing else                        |
+| MMR                    | Maintenance margin rate: the minimum margin, as a share of position value, needed to keep a position open     |
+| Liquidation price (LP) | The mark price at which Bybit forcibly closes the position                                                    |
+| R                      | The amount a lot risks at its stop: 1% of wallet balance at entry                                             |
+| Monthly loss cap       | The rule that blocks new lots once the wallet is 4% below its value at the start of the calendar month        |
 
 ## 3. Trading venue and instrument
 
