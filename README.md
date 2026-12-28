@@ -23,33 +23,14 @@ Here I outline the development process that I follow for each project that I am 
 
 ```
 .
-├── 📁 golang/       # Go: High-performance services, concurrency, & CLI tools
 ├── 📁 python/       # Python: Data science, web frameworks, & automation
 ├── 📁 nodejs/       # Node.js: Asynchronous backend services & REST APIs
 ├── 📁 js/           # JavaScript: Core language fundamentals, DOM interactions & Frontend Frameworks
-├── 📁 php/          # PHP: Server-side web development & modern frameworks
 ├── 📁 research/     # Research: Personal research articles & technical whitepapers
 └── 📁 styles/       # CSS: Stylesheets, modern UI design systems, & layout architectures
 ```
 
-### 🟢 1. Go (`/golang`)
-
-Focusing on clean architecture, strong typing, concurrency, and high-performance backend systems.
-
-- **Key Topics:** Goroutines & Channels, Interfaces, Standard Library (`net/http`), Dependency Injection.
-    
-- **Frameworks & Tools:** Gin, Fiber, GORM, Docker, Makefiles.
-    
-- **Highlights:**
-    
-    - Custom HTTP microservices and REST APIs.
-        
-    - Concurrent data processors and worker pools.
-        
-    - CLI tools and database migration patterns.
-        
-
-### 🐍 2. Python (`/python`)
+### 🐍 1. Python (`/python`)
 
 Exploring pythonic paradigms across data engineering, machine learning, web frameworks, and scripting.
 
@@ -62,7 +43,7 @@ Exploring pythonic paradigms across data engineering, machine learning, web fram
     - `📁 automation-scripts/` — Web scraping (BeautifulSoup/Selenium), file processing utilities, and API integrations.
         
 
-### 🟢 3. Node.js (`/nodejs`)
+### 🟢 2. Node.js (`/nodejs`)
 
 Building event-driven, scalable backend architectures and RESTful microservices.
 
@@ -79,7 +60,7 @@ Building event-driven, scalable backend architectures and RESTful microservices.
     - Middleware pattern implementation and REST API design.
         
 
-### 🟡 4. JavaScript (`/js`)
+### 🟡 3. JavaScript (`/js`)
 
 Mastering core language mechanics, modern ES6+ features, and client-side interactions before/alongside frameworks.
 
@@ -94,24 +75,7 @@ Mastering core language mechanics, modern ES6+ features, and client-side interac
     - Functional vs. Object-Oriented programming patterns in JS.
         
 
-### 🐘 5. PHP (`/php`)
-
-Understanding classic and modern web development using server-side scripting.
-
-- **Key Topics:** OOP in PHP 8+, PSR Standards, PDO & Database Connections, Composer Dependency Management.
-    
-- **Frameworks:** Laravel / Symfony micro-components.
-    
-- **Highlights:**
-    
-    - Custom MVC framework built from scratch.
-        
-    - Form handling, validation, and session management.
-        
-    - Database CRUD operations with secure prepared statements.
-        
-
-### 🔬 6. Research (`/research`)
+### 🔬 4. Research (`/research`)
 
 Theoretical and applied research articles exploring AI reasoning architectures, formal verification, prompt engineering, and deterministic state engines.
 
@@ -126,7 +90,7 @@ Theoretical and applied research articles exploring AI reasoning architectures, 
     - Algorithmic state engine papers and theoretical proofs.
         
 
-### 🎨 7. Styles (`/styles`)
+### 🎨 5. Styles (`/styles`)
 
 Defining visual presentation, structural layouts, and modern CSS architecture for user interfaces.
 
@@ -147,7 +111,7 @@ Defining visual presentation, structural layouts, and modern CSS architecture fo
 
 1. **Polyglot Fluency:** Understand the idiom, syntax, and best practices across different execution runtimes (compiled vs. interpreted, async vs. multi-threaded).
     
-2. **Framework Mastery:** Compare backend paradigms across Django (Python), Gin (Go), Express (Node.js), and Laravel (PHP).
+2. **Framework Mastery:** Compare backend paradigms across Django (Python) and Express (Node.js).
     
 3. **Data & Scripting:** Gain proficiency in data wrangling with Jupyter Notebooks while automating tedious tasks using Python scripts.
     
